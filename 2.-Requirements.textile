@@ -14,12 +14,19 @@ h2. 2. Identify security requirements and objectives
 | ReqID|CIAAA type | Security requirement | Security objective |
 | 1. |Confidentiality|User (email,password,CAFF, orders),Store,CAFF data must protected from external entites| Data encryption, access control |
 | 2. | Confidentiality| Comments in CAFF should be protected from Cross-site scripting, and SQL injection | Input validation |
-| 3. | Integrity| Users can only modify their own uploaded CAFF files| Access control|
-| 4. | Availability | The webstore should support Chrome 86< | Browser type support |
-| 5. | Authentication | Only users should know which CAFF they have downloaded | User authentication mechanism |
-| 6. | Authorization | CAFF files that need to be protected from unauthorized downloads| Access control |
-| 7. | Authorization | Users cannot have Admin rights | Access control |
-| 8. | Auditing | CAFF buys must be logged | Logging facilities |
+| 3. | Confidentiality| The website should have admin users | Access control|
+| 4. | Confidentiality| CAFF files should be validated during upload | Input validation|
+| 5. | Integrity| Users can only modify their own uploaded CAFF files| Access control|
+| 6. | Integrity| Emails should be used once for registration | User registration mechanism|
+| 7. | Availability | The webstore should support Chrome 86< | Browser type support |
+| 8. | Authentication | Only users should know which CAFF they have downloaded | User authentication mechanism |
+| 9. | Authorization | CAFF files that need to be protected from unauthorized downloads| Access control |
+| 10. | Authorization | Users cannot have Admin rights | Access control |
+| 11. | Authorization | Only logged in users can upload CAFF files| Access control |
+| 12. | Authorization | Only logged in users can comment on CAFF pages| Access control |
+| 13. | Authorization | Only logged in users can search for CAFF files| Access control |
+| 14. | Authorization | Only admin users can modify or delete all data| Access control |
+| 15. | Auditing | CAFF buys must be logged | Logging facilities |
 
 h2. 3. Threat assessment
 
@@ -29,10 +36,10 @@ Type of assets:
  - Logical: Source code, Database, Communications, Webstore should be protected.
 
 Identify weaknesses - Potential points of attack: Frontend, Backend, Database
-Identify possible attack interfaces: Sign in, Download CAFF, Payment, Admin right stole
+Identify possible attack interfaces: Sign in, Register, Download CAFF, Payment, Admin right stole
 Identify attack methods – threat agents: Script kiddie, other agents are not likely to be involved.
 Abuse cases:
-  - DDoS Sign-in, search
+  - DDoS Sign-in, search, register
   - SQL injection and XSS in comments
   - Fuzzing sign-in, search
 
@@ -50,7 +57,7 @@ h2. 4. Risk assessment
 "Risk_matrix":http://inf.mit.bme.hu/sites/default/files/materials/category/kateg%C3%B3ria/oktat%C3%A1s/bsc-t%C3%A1rgyak/informatikai-rendszertervez%C3%A9s/19/09-RETE-Safety_Evaluation.pdf
 
 | Abuse case name | Frequence | Impact | Risk level |
-|DDoS Sign-in, search| OCCASIONAL | INSIGNIFICANT |Tolerable|
+|DDoS Sign-in, search, register| OCCASIONAL | INSIGNIFICANT |Tolerable|
 |Sql injection | OCCASIONAL | MARGINAL | Undesirable|
 |XSS in comments | OCCASIONAL | MARGINAL| Undesirable|
 | Fuzzing sign-in, search| OCCASIONAL | INSIGNIFICANT |Tolerable|
@@ -58,7 +65,7 @@ h2. 4. Risk assessment
 h2. 5. Identify countermeasures
 
 | Abuse case name | Countermeasure|
-| DDoS Sign-in, search| Timeouts for invalid logins, and searches|
+| DDoS Sign-in, search, register| Timeouts for invalid logins, searches, and registers|
 | SQL injection | Input validation|
 |XSS in comments | Input validation|
 | Fuzzing sign-in, search | Input validation|
