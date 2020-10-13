@@ -34,6 +34,7 @@ Identify attack methods – threat agents: Script kiddie, other agents are not l
 Abuse cases:
   - DDoS Sign-in, search
   - SQL injection and XSS in comments
+  - Fuzzing sign-in, search
 
 Typical scenarios:
 1. Order process:
@@ -44,9 +45,20 @@ Typical scenarios:
 
 !https://user-images.githubusercontent.com/37378045/95864575-d7e68980-0d65-11eb-9323-e5e4987c0fd3.png!
  
-h2. Risk assessment
+h2. 4. Risk assessment
+
+"Risk_matrix":http://inf.mit.bme.hu/sites/default/files/materials/category/kateg%C3%B3ria/oktat%C3%A1s/bsc-t%C3%A1rgyak/informatikai-rendszertervez%C3%A9s/19/09-RETE-Safety_Evaluation.pdf
 
 | Abuse case name | Frequence | Impact | Risk level |
 |DDoS Sign-in, search| OCCASIONAL | INSIGNIFICANT |Tolerable|
 |Sql injection | OCCASIONAL | MARGINAL | Undesirable|
 |XSS in comments | OCCASIONAL | MARGINAL| Undesirable|
+| Fuzzing sign-in, search| OCCASIONAL | INSIGNIFICANT |Tolerable|
+
+h2. 5. Identify countermeasures
+
+| Abuse case name | Countermeasure|
+| DDoS Sign-in, search| Timeouts for invalid logins, and searches|
+| SQL injection | Input validation|
+|XSS in comments | Input validation|
+| Fuzzing sign-in, search | Input validation|
