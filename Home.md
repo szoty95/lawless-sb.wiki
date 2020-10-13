@@ -1,1 +1,2 @@
-Welcome to the lawless-sb wiki!
+Wiki-Pages for Homework phase 1.  
+[SDL Requirements](https://github.com/szoty95/lawless-sb/wiki/2.-Requirements)
