@@ -1,0 +1,52 @@
+h1. Threat modeling
+
+We use  ETSI TS 102 165-1 (Threat, Risk, Vulnerability Analysis) for threat modelling. 
+
+h2. 1. Identify the Target of Evaluation
+
+The target will be a webstore, where users can buy, upload, search for CAFF files.
+To support this functionality, we need a frontend and a backend. The frontend is a web application, the backend is a Java Spring application. The database will store user data, and webstore data. The app developers have admin rights, they can modify and delete data. 
+
+!https://user-images.githubusercontent.com/37378045/95860756-c8b10d00-0d60-11eb-93a3-1263f63ab341.png!
+
+h2. 2. Identify security requirements and objectives 
+
+| ReqID|CIAAA type | Security requirement | Security objective |
+| 1. |Confidentiality|User (email,password,CAFF, orders),Store,CAFF data must protected from external entites| Data encryption, access control |
+| 2. | Confidentiality| Comments in CAFF should be protected from Cross-site scripting, and SQL injection | Input validation |
+| 3. | Integrity| Users can only modify their own uploaded CAFF files| Access control|
+| 4. | Availability | The webstore should support Chrome 86< | Browser type support |
+| 5. | Authentication | Only users should know which CAFF they have downloaded | User authentication mechanism |
+| 6. | Authorization | CAFF files that need to be protected from unauthorized downloads| Access control |
+| 7. | Authorization | Users cannot have Admin rights | Access control |
+| 8. | Auditing | CAFF buys must be logged | Logging facilities |
+
+h2. 3. Threat assessment
+
+Type of assets:
+ - Physical: Pacso's server needs to be protected
+ - Human: Admin users should be protected from harassments.
+ - Logical: Source code, Database, Communications, Webstore should be protected.
+
+Identify weaknesses - Potential points of attack: Frontend, Backend, Database
+Identify possible attack interfaces: Sign in, Download CAFF, Payment, Admin right stole
+Identify attack methods – threat agents: Script kiddie, other agents are not likely to be involved.
+Abuse cases:
+  - DDoS Sign-in, search
+  - SQL injection and XSS in comments
+
+Typical scenarios:
+1. Order process:
+  - Scenario: The user wants to buy a CAFF file.
+
+
+!https://user-images.githubusercontent.com/37378045/95865974-9820a180-0d67-11eb-9d0c-464b2612a473.png!
+
+!https://user-images.githubusercontent.com/37378045/95864575-d7e68980-0d65-11eb-9323-e5e4987c0fd3.png!
+ 
+h2. Risk assessment
+
+| Abuse case name | Frequence | Impact | Risk level |
+|DDoS Sign-in, search| OCCASIONAL | INSIGNIFICANT |Tolerable|
+|Sql injection | OCCASIONAL | MARGINAL | Undesirable|
+|XSS in comments | OCCASIONAL | MARGINAL| Undesirable|
