@@ -1,1 +1,1 @@
-# Frontend Documentation
+# Documentation for the Frontend
