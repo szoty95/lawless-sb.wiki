@@ -19,26 +19,26 @@ When the next block is '**header**':
 >* we read the next part
 
 When the next block is '**credits**':
->*we read the 8-byte-long timestamp: the value of year is store in a 2-byte-long number, so we use once again our binary->decimal converter
->*we read the 8-byte-long length of the creator part, and we convert it to decimal values
->*we read through the creator
->*we read the next part
+>* we read the 8-byte-long timestamp: the value of year is store in a 2-byte-long number, so we use once again our binary->decimal converter
+>* we read the 8-byte-long length of the creator part, and we convert it to decimal values
+>* we read through the creator
+>* we read the next part
 
 When the next block is '**animations**':
 >Now this is a tricky part
->*we read the 8-byte-long duration
->*we read the .ciff file
+>* we read the 8-byte-long duration
+>* we read the .ciff file
 
 Reading the **CIFF file**:
->*we read the magic word: CIFF
->*we read the 8-byte-long header size
->*we read the 8-byte-long content size and we convert it to decimal
->*we read the 8-byte-long width and we convert it to decimal for further uses
->*we read the 8-byte-long height and we convert it to deacimal for further uses
->*we read the caption and we store it for further uses
->*we read the tags and we store them for further uses
->*finally we read the pixels of the preview and we save them, because we create a preview picture of them for the frontend
-*>we finish the .ciff file and read the next part (if there are any)
+>* we read the magic word: CIFF
+>* we read the 8-byte-long header size
+>* we read the 8-byte-long content size and we convert it to decimal
+>* we read the 8-byte-long width and we convert it to decimal for further uses
+>* we read the 8-byte-long height and we convert it to deacimal for further uses
+>* we read the caption and we store it for further uses
+>* we read the tags and we store them for further uses
+>* finally we read the pixels of the preview and we save them, because we create a preview picture of them for the frontend
+*> we finish the .ciff file and read the next part (if there are any)
 
 ### Useful informations
 We process the useful information and we give two different things for the backend for further use:
