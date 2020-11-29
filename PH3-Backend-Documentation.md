@@ -43,12 +43,17 @@ Endpoints for auth (Root: /api/auth):
 * /me: Get the user details in the response. 
 
 Endpoints for Caff manage (Root: /api/caff):
-* /create
-* /update
-* /delete
-* /details
-* /detailsAll
-* /picture
-* /commentAdd
+* /create: Uploading caff file and parsing, saving to DB.
+* /update: For modifying Caff metadata.
+* /delete: For deleting caff file.
+* /details: For getting the metadata of the Caff file.
+* /detailsAll: For getting the metadata of all the uploaded Caff files.
+* /picture: For getting the Preview picture of the Caff file.
+* /commentAdd: For adding a Comment to the Caff file.
 
 # Security
+
+The whole backend uses JWT security. We are giving expiring tokens for the users, and they need to give back for managing caff files. 
+We are showing the "bare" minimum for endpoints, for example, the /me endpoint only gives back the userpublic details, and not the password.
+The password is stored in hash in the DB. The user can only modify their owned caff file, but the Admin can modify all. 
+We are storing the caff file only for the parsetime in the server, after we transfer to the DB.
