@@ -38,7 +38,7 @@ Reading the **CIFF file**:
 >* we read the caption and we store it for further uses
 >* we read the tags and we store them for further uses
 >* finally we read the pixels of the preview and we save them, because we create a preview picture of them for the frontend
-*> we finish the .ciff file and read the next part (if there are any)
+>* we finish the .ciff file and read the next part (if there are any)
 
 ### Useful informations
 We process the useful information and we give two different things for the backend for further use:
