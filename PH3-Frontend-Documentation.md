@@ -16,6 +16,7 @@ The frontend code is written in React. We created the following features:
 ![image](https://user-images.githubusercontent.com/35693959/100551309-e76f5280-327f-11eb-8d62-3a742d981de4.png)
 ![image](https://user-images.githubusercontent.com/35693959/100551331-0c63c580-3280-11eb-9d22-82e85ac42a49.png)
 ![image](https://user-images.githubusercontent.com/35693959/100551363-3b7a3700-3280-11eb-956f-7bc2e5853f92.png)
+![image](https://user-images.githubusercontent.com/35693959/100551504-46819700-3281-11eb-9020-a36052e84880.png)
 
 
 
