@@ -1,6 +1,6 @@
 # Documentation for the Frontend
 
-## User features
+The frontend code is written in React. We created the following features:
  
   * Login / Logout 
   * List animation
@@ -10,6 +10,8 @@
   * Comments
   * Different view for Admin and User
   * Different view for logged in and logged out user
+
+
 ![image](https://user-images.githubusercontent.com/35693959/100551267-b55df080-327f-11eb-92ee-6272fe571f8c.png)
 ![image](https://user-images.githubusercontent.com/35693959/100551309-e76f5280-327f-11eb-8d62-3a742d981de4.png)
 ![image](https://user-images.githubusercontent.com/35693959/100551331-0c63c580-3280-11eb-9d22-82e85ac42a49.png)
@@ -28,4 +30,4 @@ We created Airbnb coding style ESlint config to the frontend code base. Running 
 
 ![image](https://user-images.githubusercontent.com/35693959/100551217-89db0600-327f-11eb-9ea8-a832e68d514a.png)
 
-## Tesztek
+## Tests
