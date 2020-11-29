@@ -63,7 +63,9 @@ In the LoginForm we tested the username and password input fields. These are the
   * Username input change
   * Password change
   * Submit login form
+
 We are tested the the RegistrationForm too:
+
   * Test RegisterForm rendering
   * Test user input form working
   * Username input change
