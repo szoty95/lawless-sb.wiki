@@ -266,7 +266,13 @@ Result:
 >
 >The vulnerability defence is **WORKING**.
 
-* Bugs in the authentication
+* Stealing admin's rights:
+Users can only register "User" role through API. Creating Admin user is only possible after modifying the database itself. So it is safe for registration. But if a user steals the logged in admin Token or password, then it is possible to get admin rights.
+
+Result:
+>
+>The vulnerability is **OPEN**, but it is not likely.
+
 * Not authenticated endpoints:
  
 The following code shows, that we specified explicitly where we don't need the authentication data, for example, to get the Caff metadata or to register a user. Any else request needs to be authenticated before use. 
