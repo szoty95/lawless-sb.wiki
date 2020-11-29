@@ -31,7 +31,24 @@ There are four DAOs:
 * RoleRepository: Manages user roles (User or Admin).
 * UserRepository: Manages users, register, login, delete.
 
-### Business Logic layer
+### Service Logic layer
+We need to satisfy the requirements coming from the frontend, so we need interfaces to communicate. The requirements are mostly database search or insert, so we didn't implement another Business Logic layer. After login, the user gets a Token, which is valid for 30 mins. He needs it for managing Caffs.
+There are two main services:
+* Auth: Login, Register, Authorize users.
+* CAFF manage: Upload, parse, download, modify, delete Caffs.
 
+Endpoints for auth (Root: /api/auth):
+* /register: Register new user. Request body: ( username, email, first name, Lastname, password). After successful registration, the user gets a Bearer Token.
+* /login: Login user. Request body: (username, email, password).
+* /me: Get the user details in the response. 
 
-### API layer
+Endpoints for Caff manage (Root: /api/caff):
+* /create
+* /update
+* /delete
+* /details
+* /detailsAll
+* /picture
+* /commentAdd
+
+# Security
