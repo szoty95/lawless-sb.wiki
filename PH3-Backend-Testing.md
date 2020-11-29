@@ -98,119 +98,148 @@ Result:
 
 ### 8.) Delete parsed files
 Input:
-> We call the deleteParsedFiles() with a non-existing User's data.
-
+> We call the deleteParsedFiles().
 
 Expected output:
-> We expect to get a LawlessException with the message "Cant fint user".
+> We expect that the parsed files will be removed after the test.
 
 Result:
-> We got the expected exception.
+> The file were deleted successfully.
 >
 >The test has **PASSED**.
 
 ### 9.) Update Caff Response
 Input:
-> We call the getUserSafely() with an non-existing User's data. 
+> We call the update() with the corresponding data.
+>
+> `public UpdateCaffResponse update(UserDetails userDetails, UpdateCaffRequest request)`
 
 Expected output:
-> We expect to get a LawlessException with the message "Cant fint user".
+> We expect that the dedicated CaffResponse will be updated.
 
 Result:
-> We got the expected exception.
+> The Caff was successfully updated.
 >
 >The test has **PASSED**.
 
 ### 10.) Delete Caff Response
 Input:
-> We call the getUserSafely() with an non-existing User's data. 
+> We call the delete() with the corresponding data.
+>
+> `public DeleteCaffResponse delete(UserDetails userDetails, Long id)`
 
 Expected output:
-> We expect to get a LawlessException with the message "Cant fint user".
+> We expect that the dedicated CaffResponse will be removed.
 
 Result:
-> We got the expected exception.
+> The CaffResponse was removed successfully.
 >
 >The test has **PASSED**.
 
 ### 11.) Get deatils of Caff Response
 Input:
-> We call the getUserSafely() with an non-existing User's data. 
+> We call the details() with an existing id.
+>
+> `public DetailsCaffResponse details(Long id)`
 
 Expected output:
-> We expect to get a LawlessException with the message "Cant fint user".
+> We expect to get the details of the Caff response with the corresponding id.
 
 Result:
-> We got the expected exception.
+> We got the informations of the right Caff response.
 >
 >The test has **PASSED**.
 
 ### 12.) Get a preview picture
 Input:
-> We call the getUserSafely() with an non-existing User's data. 
+> We call the getPicture() with an existing id.
+>
+> `public CaffPictureResponse getPicture(Long id)`
 
 Expected output:
-> We expect to get a LawlessException with the message "Cant fint user".
+> We expect to get the picture with the corresponding id.
 
 Result:
-> We got the expected exception.
+> We got the expected picture.
 >
 >The test has **PASSED**.
 
 ### 13.) Get the List of Caffs
 Input:
-> We call the getUserSafely() with an non-existing User's data. 
+> We call the detailsAll().
+>
+> `public DetailsAllCaffResponse detailsAll()`
 
 Expected output:
-> We expect to get a LawlessException with the message "Cant fint user".
+> We expect to get the DetailsAllCaffResponse object with the right informations.
 
 Result:
-> We got the expected exception.
+> We got the object with the corresponding attributes.
 >
 >The test has **PASSED**.
 
-### 14.) Read the bytes of a file
+### 14.) Add comment
 Input:
-> We call the getUserSafely() with an non-existing User's data. 
+> We call the commentAdd() with the corresponding parameters.
+>
+> `public CommentAddCaffResponse commentAdd(UserDetails userDetails, CommentAddCaffRequest request)`
 
 Expected output:
-> We expect to get a LawlessException with the message "Cant fint user".
+> We expect the comment to be added to the corresponding Caff file.
 
 Result:
-> We got the expected exception.
+> The comment was added successfully.
 >
 >The test has **PASSED**.
 
-### 15.) Save Caff file locally
+### 15.) Read the bytes of a file
 Input:
-> We call the getUserSafely() with an non-existing User's data. 
+> We call the readBytesOfFile() with an existing File. 
 
 Expected output:
-> We expect to get a LawlessException with the message "Cant fint user".
+> We expect to get the array of bytes that the file consists of.
 
 Result:
-> We got the expected exception.
+> We got the expected array.
 >
 >The test has **PASSED**.
 
-### 16.) Parse a Caff file
+### 16.) Save Caff file location
 Input:
-> We call the getUserSafely() with an non-existing User's data. 
+> We call the saveCafftoLocal() with existing data.
+>
+> `private void saveCafftoLocal(MultipartFile multipartFileCaff)`
 
 Expected output:
-> We expect to get a LawlessException with the message "Cant fint user".
+> We expect that the Caff file's path get added successfully.
 
 Result:
-> We got the expected exception.
+> The rootDirectory was successfully updated.
 >
 >The test has **PASSED**.
 
-### 17.) Parse a faulty Caff file
+### 17.) Parse a Caff file
 Input:
-> We call the getUserSafely() with an non-existing User's data. 
+> We call the parseCaff() with a normal Caff file.
+>
+> `private void parseCaff(Caff caff, MultipartFile multipartFileCaff)`
 
 Expected output:
-> We expect to get a LawlessException with the message "Cant fint user".
+> We expect that the parse will be successful..
+
+Result:
+> The parsing was successfully made.
+>
+>The test has **PASSED**.
+
+### 18.) Parse a faulty Caff file
+Input:
+> We call the parseCaff() with a faulty Caff file. 
+>
+> `private void parseCaff(Caff caff, MultipartFile multipartFileCaff)`
+
+Expected output:
+> We expect a LawlessException, because the file was faulty.
 
 Result:
 > We got the expected exception.
