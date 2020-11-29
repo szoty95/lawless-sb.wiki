@@ -10,7 +10,11 @@ Wiki-Pages for Homework phase 1.
 Wiki-Pages for Homework phase 3.
 
 [Documentation for backend]()
+
 [Documentation for the DB]()
+
 [Documentation for the C++ parser]()
+
 [Documentation for the frontend]()
+
 [Documentation for the testing]()
