@@ -2,55 +2,7 @@
 
 ## Functional Testing
 
-### 1.) Get User
-Input:
-> We call the getUserSafely() with an existing User's data. 
-
-Expected output:
-> We expect to get back the User we were looking for.
-
-Result:
->We got the corresponding User.
->
->The test has **PASSED**.
-
-### 2.) Get a non-existing User
-Input:
-> We call the getUserSafely() with an non-existing User's data. 
-
-Expected output:
-> We expect to get a LawlessException with the message "Cant fint user".
-
-Result:
-> We got the expected exception.
->
->The test has **PASSED**.
-
-### 3.) Get a CAFF file
-Input:
-> We call the getCaffSafely() with an existing Caff Id. 
-
-Expected output:
-> We expect to get the Caff we were looking for.
-
-Result:
-> We got the expected Caff file.
->
->The test has **PASSED**.
-
-### 4.) Get a faulty Caff file
-Input:
-> We call the getCaffSafely() with an non-existing Caff Id. 
-
-Expected output:
-> We expect to get a LawlessException with the message "Cant fint caff".
-
-Result:
-> We got the expected exception.
->
->The test has **PASSED**.
-
-### 5.) Get OsName on Windows
+### Get OsName on Windows
 Input:
 > We call the getOsName() when running the program on Windows.
 >
@@ -66,7 +18,7 @@ Result:
 >
 >The test has **PASSED**.
 
-### 6.) Get OsName on Linux
+### Get OsName on Linux
 Input:
 > We call the getOsName() when running the program on Linux.
 >
@@ -82,7 +34,7 @@ Result:
 >
 >The test has **PASSED**.
 
-### 7.) Create a CreateCaffResponse
+### Create a CreateCaffResponse
 Input:
 > We call the create() with existing data.
 >
@@ -96,19 +48,7 @@ Result:
 >
 >The test has **PASSED**.
 
-### 8.) Delete parsed files
-Input:
-> We call the deleteParsedFiles().
-
-Expected output:
-> We expect that the parsed files will be removed after the test.
-
-Result:
-> The file were deleted successfully.
->
->The test has **PASSED**.
-
-### 9.) Update Caff Response
+### Update Caff Response
 Input:
 > We call the update() with the corresponding data.
 >
@@ -122,7 +62,7 @@ Result:
 >
 >The test has **PASSED**.
 
-### 10.) Delete Caff Response
+### Delete Caff Response
 Input:
 > We call the delete() with the corresponding data.
 >
@@ -136,7 +76,7 @@ Result:
 >
 >The test has **PASSED**.
 
-### 11.) Get deatils of Caff Response
+### Get deatils of Caff Response
 Input:
 > We call the details() with an existing id.
 >
@@ -150,7 +90,7 @@ Result:
 >
 >The test has **PASSED**.
 
-### 12.) Get a preview picture
+### Get a preview picture
 Input:
 > We call the getPicture() with an existing id.
 >
@@ -164,7 +104,7 @@ Result:
 >
 >The test has **PASSED**.
 
-### 13.) Get the List of Caffs
+### Get the List of Caffs
 Input:
 > We call the detailsAll().
 >
@@ -178,7 +118,7 @@ Result:
 >
 >The test has **PASSED**.
 
-### 14.) Add comment
+### Add comment
 Input:
 > We call the commentAdd() with the corresponding parameters.
 >
@@ -192,33 +132,7 @@ Result:
 >
 >The test has **PASSED**.
 
-### 15.) Read the bytes of a file
-Input:
-> We call the readBytesOfFile() with an existing File. 
-
-Expected output:
-> We expect to get the array of bytes that the file consists of.
-
-Result:
-> We got the expected array.
->
->The test has **PASSED**.
-
-### 16.) Save Caff file location
-Input:
-> We call the saveCafftoLocal() with existing data.
->
-> `private void saveCafftoLocal(MultipartFile multipartFileCaff)`
-
-Expected output:
-> We expect that the Caff file's path get added successfully.
-
-Result:
-> The rootDirectory was successfully updated.
->
->The test has **PASSED**.
-
-### 17.) Parse a Caff file
+### Parse a Caff file
 Input:
 > We call the parseCaff() with a normal Caff file.
 >
@@ -232,7 +146,7 @@ Result:
 >
 >The test has **PASSED**.
 
-### 18.) Parse a faulty Caff file
+### Parse a faulty Caff file
 Input:
 > We call the parseCaff() with a faulty Caff file. 
 >
