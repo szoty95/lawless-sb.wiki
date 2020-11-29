@@ -54,3 +54,22 @@ We created Airbnb coding style ESlint config to the frontend code base. Running 
 ![image](https://user-images.githubusercontent.com/35693959/100551217-89db0600-327f-11eb-9ea8-a832e68d514a.png)
 
 ## Tests
+
+We use jest test tool for test shallow rendering of the forms.
+
+In the LoginForm we tested the username and password input fields. These are the test cases:
+  * Test LoginForm rendering
+  * Test user input form working
+  * Username input change
+  * Password change
+  * Submit login form
+We are tested the the RegistrationForm too:
+  * Test RegisterForm rendering
+  * Test user input form working
+  * Username input change
+  * Password1 change
+  * Password2 change
+  * Last Name change
+  * First Name change
+  * Email change
+
