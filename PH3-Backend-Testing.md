@@ -260,5 +260,21 @@ Here is what we have found:
 ### Potential vulnerabilities
 * Database injection
 * Bugs in the authentication
-* Not authorized endpoints
+* Not authenticated endpoints:
+The following code shows, that we specified explicitly where we don't need the authentication data, for example, to get the Caff metadata or to register a user. Any else request needs to be authenticated before use. 
+'''
+    protected void configure(HttpSecurity http) throws Exception {
+        http.cors().and().csrf().disable()
+                .exceptionHandling().authenticationEntryPoint(unauthorizedHandler).and()
+                .sessionManagement().sessionCreationPolicy(SessionCreationPolicy.STATELESS).and()
+                .authorizeRequests().antMatchers("/api/auth/login").permitAll()
+                .antMatchers("/api/auth/register").permitAll()
+                .antMatchers("/api/caff/details").permitAll()
+                .antMatchers("/api/caff/picture").permitAll()
+                .antMatchers("/api/caff/detailsAll").permitAll()
+                .anyRequest().authenticated();
+
+        http.addFilterBefore(authenticationJwtTokenFilter(), UsernamePasswordAuthenticationFilter.class);
+    }
+'''
 * Missing Data validation
