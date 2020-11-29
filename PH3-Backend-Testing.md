@@ -132,35 +132,6 @@ Result:
 >
 >The test has **PASSED**.
 
-### Parse a Caff file
-Input:
-> We call the parseCaff() with a normal Caff file.
->
-> `private void parseCaff(Caff caff, MultipartFile multipartFileCaff)`
-
-Expected output:
-> We expect that the parse will be successful..
-
-Result:
-> The parsing was successfully made.
->
->The test has **PASSED**.
-
-### Parse a faulty Caff file
-Input:
-> We call the parseCaff() with a faulty Caff file. 
->
-> `private void parseCaff(Caff caff, MultipartFile multipartFileCaff)`
-
-Expected output:
-> We expect a LawlessException, because the file was faulty.
-
-Result:
-> We got the expected exception.
->
->The test has **PASSED**.
-
-
 ***
 
 ## Security Testing
