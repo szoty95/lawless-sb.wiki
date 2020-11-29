@@ -255,7 +255,7 @@ Result:
 We have run analysis on the whole backend system to find the potential leaks, bugs and injection vulnerabilities in our code.
 
 Here is what we have found:
-![SpotBugs report](ss)
+![image](https://user-images.githubusercontent.com/37378045/100551905-0243c600-3284-11eb-9cec-7ba40b9658c7.png)
 
 ### Potential vulnerabilities
 * Database injection
