@@ -1,1 +1,1 @@
-# C++ parser documentation
+# Documentation for the C++ parser
