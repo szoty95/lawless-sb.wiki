@@ -258,7 +258,8 @@ Here is what we have found:
 ![image](https://user-images.githubusercontent.com/37378045/100551905-0243c600-3284-11eb-9cec-7ba40b9658c7.png)
 
 ### Potential vulnerabilities
-* Database injection:
+* Database injection:  
+
 Spring Data JPA uses bind parameters for all its features. There is very little String concatenation going on and that only with stuff that doesn't come from end-users. Therefore Spring Data JPA is secure against SQL injection. We only use JPA's.save() method, and we don't construct any queries by ourself.
 
 Result:
@@ -267,8 +268,10 @@ Result:
 
 * Bugs in the authentication
 * Not authenticated endpoints:
+ 
 The following code shows, that we specified explicitly where we don't need the authentication data, for example, to get the Caff metadata or to register a user. Any else request needs to be authenticated before use. 
-'''
+
+```java
     protected void configure(HttpSecurity http) throws Exception {
         http.cors().and().csrf().disable()
                 .exceptionHandling().authenticationEntryPoint(unauthorizedHandler).and()
@@ -282,7 +285,7 @@ The following code shows, that we specified explicitly where we don't need the a
 
         http.addFilterBefore(authenticationJwtTokenFilter(), UsernamePasswordAuthenticationFilter.class);
     }
-'''
+```
 
 
 Result:
