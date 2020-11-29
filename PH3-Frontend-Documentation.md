@@ -53,6 +53,10 @@ We created Airbnb coding style ESlint config to the frontend code base. Running 
 
 ![image](https://user-images.githubusercontent.com/35693959/100551217-89db0600-327f-11eb-9ea8-a832e68d514a.png)
 
+## Sentry
+
+We use Sentry to monitoring our application. It is very useful to diagnose, fix, and optimize the performance of code.
+
 ## Tests
 
 We use jest test tool for test shallow rendering of the forms.
