@@ -55,7 +55,7 @@ We created Airbnb coding style ESlint config to the frontend code base. Running 
 
 ## Sentry
 
-We use Sentry to monitoring our application. It is very useful to diagnose, fix, and optimize the performance of code.
+We use Sentry to monitoring our application. It is very useful tool to diagnose, fix, and optimize the performance of code.
 
 ## Tests
 
