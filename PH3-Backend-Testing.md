@@ -248,3 +248,17 @@ Result:
 
 
 ***
+
+## Security Testing
+
+### SpotBugs
+We have run analysis on the whole backend system to find the potential leaks, bugs and injection vulnerabilities in our code.
+
+Here is what we have found:
+![SpotBugs report](ss)
+
+### Potential vulnerabilities
+* Database injection
+* Bugs in the authentication
+* Not authorized endpoints
+* Missing Data validation
