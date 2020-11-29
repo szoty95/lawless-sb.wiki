@@ -298,4 +298,9 @@ Result:
 >
 >The vulnerability defence is **WORKING**.
 
-* Missing Data validation
+* Missing Data validation:
+The requests are working through Spring's API. These request must have the proper information, the fields must be in the request otherwise the server gives back exception.
+
+Result:
+>
+>The vulnerability defence is **WORKING**.
