@@ -1,4 +1,4 @@
-Wiki-Pages for Homework phase 1.
+## Wiki-Pages for Homework phase 1.
 
 [SDL Requirements](https://github.com/szoty95/lawless-sb/wiki/2.-Requirements)
   
@@ -7,14 +7,22 @@ Wiki-Pages for Homework phase 1.
 [SDL Verification](https://github.com/szoty95/lawless-sb/wiki/5.-Verification)
 
 
-Wiki-Pages for Homework phase 3.
+## Wiki-Pages for Homework phase 3.
 
-[Documentation for backend]()
+### C++ parser
 
-[Documentation for the DB]()
+[Documentation for the C++ parser](https://github.com/szoty95/lawless-sb/wiki/PH3-C-Parser-Documentation)
 
-[Documentation for the C++ parser]()
+### DB specifics
 
-[Documentation for the frontend]()
+[Documentation and specifics for the DB](https://github.com/szoty95/lawless-sb/wiki/PH3-DB-specifics)
 
-[Documentation for the testing]()
+### Backend
+
+[Documentation for backend](https://github.com/szoty95/lawless-sb/wiki/PH3-Backend-Documentation)
+
+[Testing for backend](https://github.com/szoty95/lawless-sb/wiki/PH3-Backend-Testing)
+
+### Frontend
+
+[Documentation for the frontend](https://github.com/szoty95/lawless-sb/wiki/PH3-Frontend-Documentation)
