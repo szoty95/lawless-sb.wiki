@@ -43,4 +43,4 @@ Reading the **CIFF file**:
 ### Useful informations
 We process the useful information and we give two different things for the backend for further use:
 * First we generate a .ppm file, which is an image. This is the CIFF preview of the CAFF file. This will be pinned on the webpage by the frontend.
-* Second we give a block of information which contains the height, the width and the tags of the image. This will also be useful for the frontend code.
+* Second we give a block of information which contains the height, the width and the tags of the image. This will also be useful for the frontend.
